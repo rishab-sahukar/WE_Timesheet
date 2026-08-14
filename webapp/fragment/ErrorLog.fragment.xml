@@ -1,0 +1,57 @@
+<core:FragmentDefinition xmlns:core="sap.ui.core" xmlns:f="sap.ui.layout.form" xmlns:l="sap.ui.layout" xmlns="sap.m">
+	<Dialog draggable="true" resizable="false" horizontalScrolling="false" id="idOvertakeData" showHeader="true" stretch="false"
+		title="Error in submitting timesheet" type="Standard" verticalScrolling="false" contentWidth="800px" xmlns:core="sap.ui.core"
+		xmlns:t="sap.ui.table" xmlns:form="sap.ui.layout.form" xmlns:l="sap.ui.layout" xmlns="sap.m">
+		<!--	<Dialog draggable="true" resizable="true" contentWidth="35rem" title="Create another item">-->
+		<l:Grid width="auto" hSpacing="2" defaultSpan="L12 M12 S12">
+			<l:content>
+				<!--	<f:SimpleForm layout="ResponsiveGridLayout" labelSpanXL="-1" labelSpanL="12" labelSpanM="12" labelSpanS="12"
+					adjustLabelSpan="true" emptySpanXL="-1" emptySpanL="0" emptySpanM="0" emptySpanS="0" columnsXL="3" columnsL="3" columnsM="3"
+					singleContainerFullSize="false" breakpointXL="1440" breakpointL="1024" breakpointM="600" editable="true">
+					<f:content>-->
+				<t:Table class="sapUiSizeCompact" id="idTableError" rows="{ErrorLog>/}" selectionMode="None" width="100%" sort="ActType">
+					<t:columns>
+						<t:Column width="20%">
+							<Text text="Work Date" class="columnHeader"/>
+							<t:template>
+								<Text text="{path: 'ErrorLog>WorkDate' , formatter:'.formatter.getDateFormatterError'}"/>
+							</t:template>
+						</t:Column>
+						<t:Column width="auto">
+							<Text text="From - To" class="columnHeader"/>
+							<t:template>
+								<Text text="{parts: [{path:'ErrorLog>StartTime'}, {path: 'ErrorLog>EndTime' }], formatter:'.formatter.timeFormatError'}"/>
+							</t:template>
+						</t:Column>
+						<t:Column width="auto">
+							<Text text="PSP Element" class="columnHeader"/>
+							<t:template>
+								<Text text="{ErrorLog>WbsElement}"/>
+							</t:template>
+						</t:Column>
+						<t:Column width="auto">
+							<Text text="Activity Type" class="columnHeader"/>
+							<t:template>
+								<Text text="{ErrorLog>ActType}"/>
+							</t:template>
+						</t:Column>
+						<t:Column width="30%">
+							<Text text="Error Message" class="columnHeader"/>
+							<t:template>
+								<Text text="{ErrorLog>Description}"/>
+							</t:template>
+						</t:Column>
+					</t:columns>
+				</t:Table>
+				<!--</f:content>
+				</f:SimpleForm>-->
+			</l:content>
+		</l:Grid>
+		<beginButton>
+			<Button text="Cancel" press="onPressNoError" width="160px"/>
+		</beginButton>
+		<endButton>
+			<Button icon="sap-icon://email" text="Send E-mail to Timesheet Support" press="onEmailToSupport" width="266px" type="Emphasized"/>
+		</endButton>
+	</Dialog>
+</core:FragmentDefinition>

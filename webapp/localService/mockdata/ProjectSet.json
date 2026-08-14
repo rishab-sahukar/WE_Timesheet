@@ -1,0 +1,151 @@
+[{
+	"HeaderId": "HeaderId 1",
+	"WbsElement": "WbsElement 1",
+	"ProjDesc": "ProjDesc 1",
+	"DatAb": "/Date(967796842000)/",
+	"DatBi": "/Date(1114244842000)/",
+	"__metadata": {
+		"uri": "ProjectSet('WbsElement%201')",
+		"type": "ZTSH_SRV.Project"
+	},
+	"ProjectHdr": {
+		"__deferred": {
+			"uri": "ProjectSet('WbsElement%201')/ProjectHdr"
+		}
+	}
+}, {
+	"HeaderId": "HeaderId 2",
+	"WbsElement": "WbsElement 2",
+	"ProjDesc": "ProjDesc 2",
+	"DatAb": "/Date(1264148842000)/",
+	"DatBi": "/Date(1509179242000)/",
+	"__metadata": {
+		"uri": "ProjectSet('WbsElement%202')",
+		"type": "ZTSH_SRV.Project"
+	},
+	"ProjectHdr": {
+		"__deferred": {
+			"uri": "ProjectSet('WbsElement%202')/ProjectHdr"
+		}
+	}
+}, {
+	"HeaderId": "HeaderId 3",
+	"WbsElement": "WbsElement 3",
+	"ProjDesc": "ProjDesc 3",
+	"DatAb": "/Date(1149150442000)/",
+	"DatBi": "/Date(1224664042000)/",
+	"__metadata": {
+		"uri": "ProjectSet('WbsElement%203')",
+		"type": "ZTSH_SRV.Project"
+	},
+	"ProjectHdr": {
+		"__deferred": {
+			"uri": "ProjectSet('WbsElement%203')/ProjectHdr"
+		}
+	}
+}, {
+	"HeaderId": "HeaderId 4",
+	"WbsElement": "WbsElement 4",
+	"ProjDesc": "ProjDesc 4",
+	"DatAb": "/Date(1190104042000)/",
+	"DatBi": "/Date(1157704042000)/",
+	"__metadata": {
+		"uri": "ProjectSet('WbsElement%204')",
+		"type": "ZTSH_SRV.Project"
+	},
+	"ProjectHdr": {
+		"__deferred": {
+			"uri": "ProjectSet('WbsElement%204')/ProjectHdr"
+		}
+	}
+}, {
+	"HeaderId": "HeaderId 5",
+	"WbsElement": "WbsElement 5",
+	"ProjDesc": "ProjDesc 5",
+	"DatAb": "/Date(1139214442000)/",
+	"DatBi": "/Date(1405326442000)/",
+	"__metadata": {
+		"uri": "ProjectSet('WbsElement%205')",
+		"type": "ZTSH_SRV.Project"
+	},
+	"ProjectHdr": {
+		"__deferred": {
+			"uri": "ProjectSet('WbsElement%205')/ProjectHdr"
+		}
+	}
+}, {
+	"HeaderId": "HeaderId 6",
+	"WbsElement": "WbsElement 6",
+	"ProjDesc": "ProjDesc 6",
+	"DatAb": "/Date(1298968042000)/",
+	"DatBi": "/Date(1516091242000)/",
+	"__metadata": {
+		"uri": "ProjectSet('WbsElement%206')",
+		"type": "ZTSH_SRV.Project"
+	},
+	"ProjectHdr": {
+		"__deferred": {
+			"uri": "ProjectSet('WbsElement%206')/ProjectHdr"
+		}
+	}
+}, {
+	"HeaderId": "HeaderId 7",
+	"WbsElement": "WbsElement 7",
+	"ProjDesc": "ProjDesc 7",
+	"DatAb": "/Date(1274171242000)/",
+	"DatBi": "/Date(990260842000)/",
+	"__metadata": {
+		"uri": "ProjectSet('WbsElement%207')",
+		"type": "ZTSH_SRV.Project"
+	},
+	"ProjectHdr": {
+		"__deferred": {
+			"uri": "ProjectSet('WbsElement%207')/ProjectHdr"
+		}
+	}
+}, {
+	"HeaderId": "HeaderId 8",
+	"WbsElement": "WbsElement 8",
+	"ProjDesc": "ProjDesc 8",
+	"DatAb": "/Date(1532334442000)/",
+	"DatBi": "/Date(1210148842000)/",
+	"__metadata": {
+		"uri": "ProjectSet('WbsElement%208')",
+		"type": "ZTSH_SRV.Project"
+	},
+	"ProjectHdr": {
+		"__deferred": {
+			"uri": "ProjectSet('WbsElement%208')/ProjectHdr"
+		}
+	}
+}, {
+	"HeaderId": "HeaderId 9",
+	"WbsElement": "WbsElement 9",
+	"ProjDesc": "ProjDesc 9",
+	"DatAb": "/Date(1539937642000)/",
+	"DatBi": "/Date(1555489642000)/",
+	"__metadata": {
+		"uri": "ProjectSet('WbsElement%209')",
+		"type": "ZTSH_SRV.Project"
+	},
+	"ProjectHdr": {
+		"__deferred": {
+			"uri": "ProjectSet('WbsElement%209')/ProjectHdr"
+		}
+	}
+}, {
+	"HeaderId": "HeaderId 10",
+	"WbsElement": "WbsElement 10",
+	"ProjDesc": "ProjDesc 10",
+	"DatAb": "/Date(1039422442000)/",
+	"DatBi": "/Date(1239352042000)/",
+	"__metadata": {
+		"uri": "ProjectSet('WbsElement%2010')",
+		"type": "ZTSH_SRV.Project"
+	},
+	"ProjectHdr": {
+		"__deferred": {
+			"uri": "ProjectSet('WbsElement%2010')/ProjectHdr"
+		}
+	}
+}]

@@ -1,0 +1,211 @@
+[{
+	"OrtId": "OrtId 1",
+	"OrtText": "OrtText 1",
+	"ProjectHeaderId": "HeaderId 1",
+	"Freq": 9,
+	"Fkm": 792.26,
+	"FStu": 9443.37,
+	"__metadata": {
+		"uri": "UsageOrtSet(OrtId='OrtId%201',ProjectHeaderId='HeaderId%201')",
+		"type": "ZTSH_SRV.UsageOrt"
+	},
+	"ProjectHdr": {
+		"__deferred": {
+			"uri": "UsageOrtSet(OrtId='OrtId%201',ProjectHeaderId='HeaderId%201')/ProjectHdr"
+		}
+	},
+	"Ort": {
+		"__deferred": {
+			"uri": "UsageOrtSet(OrtId='OrtId%201',ProjectHeaderId='HeaderId%201')/Ort"
+		}
+	}
+}, {
+	"OrtId": "OrtId 2",
+	"OrtText": "OrtText 2",
+	"ProjectHeaderId": "HeaderId 2",
+	"Freq": 416,
+	"Fkm": 1898.54,
+	"FStu": 1082.41,
+	"__metadata": {
+		"uri": "UsageOrtSet(OrtId='OrtId%202',ProjectHeaderId='HeaderId%202')",
+		"type": "ZTSH_SRV.UsageOrt"
+	},
+	"ProjectHdr": {
+		"__deferred": {
+			"uri": "UsageOrtSet(OrtId='OrtId%202',ProjectHeaderId='HeaderId%202')/ProjectHdr"
+		}
+	},
+	"Ort": {
+		"__deferred": {
+			"uri": "UsageOrtSet(OrtId='OrtId%202',ProjectHeaderId='HeaderId%202')/Ort"
+		}
+	}
+}, {
+	"OrtId": "OrtId 3",
+	"OrtText": "OrtText 3",
+	"ProjectHeaderId": "HeaderId 3",
+	"Freq": 6671,
+	"Fkm": 6618.7,
+	"FStu": 2383.08,
+	"__metadata": {
+		"uri": "UsageOrtSet(OrtId='OrtId%203',ProjectHeaderId='HeaderId%203')",
+		"type": "ZTSH_SRV.UsageOrt"
+	},
+	"ProjectHdr": {
+		"__deferred": {
+			"uri": "UsageOrtSet(OrtId='OrtId%203',ProjectHeaderId='HeaderId%203')/ProjectHdr"
+		}
+	},
+	"Ort": {
+		"__deferred": {
+			"uri": "UsageOrtSet(OrtId='OrtId%203',ProjectHeaderId='HeaderId%203')/Ort"
+		}
+	}
+}, {
+	"OrtId": "OrtId 4",
+	"OrtText": "OrtText 4",
+	"ProjectHeaderId": "HeaderId 4",
+	"Freq": 2613,
+	"Fkm": 8548.36,
+	"FStu": 6959.46,
+	"__metadata": {
+		"uri": "UsageOrtSet(OrtId='OrtId%204',ProjectHeaderId='HeaderId%204')",
+		"type": "ZTSH_SRV.UsageOrt"
+	},
+	"ProjectHdr": {
+		"__deferred": {
+			"uri": "UsageOrtSet(OrtId='OrtId%204',ProjectHeaderId='HeaderId%204')/ProjectHdr"
+		}
+	},
+	"Ort": {
+		"__deferred": {
+			"uri": "UsageOrtSet(OrtId='OrtId%204',ProjectHeaderId='HeaderId%204')/Ort"
+		}
+	}
+}, {
+	"OrtId": "OrtId 5",
+	"OrtText": "OrtText 5",
+	"ProjectHeaderId": "HeaderId 5",
+	"Freq": 7960,
+	"Fkm": 251.74,
+	"FStu": 5925.62,
+	"__metadata": {
+		"uri": "UsageOrtSet(OrtId='OrtId%205',ProjectHeaderId='HeaderId%205')",
+		"type": "ZTSH_SRV.UsageOrt"
+	},
+	"ProjectHdr": {
+		"__deferred": {
+			"uri": "UsageOrtSet(OrtId='OrtId%205',ProjectHeaderId='HeaderId%205')/ProjectHdr"
+		}
+	},
+	"Ort": {
+		"__deferred": {
+			"uri": "UsageOrtSet(OrtId='OrtId%205',ProjectHeaderId='HeaderId%205')/Ort"
+		}
+	}
+}, {
+	"OrtId": "OrtId 6",
+	"OrtText": "OrtText 6",
+	"ProjectHeaderId": "HeaderId 6",
+	"Freq": 2584,
+	"Fkm": 2342.41,
+	"FStu": 5615.07,
+	"__metadata": {
+		"uri": "UsageOrtSet(OrtId='OrtId%206',ProjectHeaderId='HeaderId%206')",
+		"type": "ZTSH_SRV.UsageOrt"
+	},
+	"ProjectHdr": {
+		"__deferred": {
+			"uri": "UsageOrtSet(OrtId='OrtId%206',ProjectHeaderId='HeaderId%206')/ProjectHdr"
+		}
+	},
+	"Ort": {
+		"__deferred": {
+			"uri": "UsageOrtSet(OrtId='OrtId%206',ProjectHeaderId='HeaderId%206')/Ort"
+		}
+	}
+}, {
+	"OrtId": "OrtId 7",
+	"OrtText": "OrtText 7",
+	"ProjectHeaderId": "HeaderId 7",
+	"Freq": 5101,
+	"Fkm": 6240.58,
+	"FStu": 5720.06,
+	"__metadata": {
+		"uri": "UsageOrtSet(OrtId='OrtId%207',ProjectHeaderId='HeaderId%207')",
+		"type": "ZTSH_SRV.UsageOrt"
+	},
+	"ProjectHdr": {
+		"__deferred": {
+			"uri": "UsageOrtSet(OrtId='OrtId%207',ProjectHeaderId='HeaderId%207')/ProjectHdr"
+		}
+	},
+	"Ort": {
+		"__deferred": {
+			"uri": "UsageOrtSet(OrtId='OrtId%207',ProjectHeaderId='HeaderId%207')/Ort"
+		}
+	}
+}, {
+	"OrtId": "OrtId 8",
+	"OrtText": "OrtText 8",
+	"ProjectHeaderId": "HeaderId 8",
+	"Freq": 7638,
+	"Fkm": 775.84,
+	"FStu": 9007.52,
+	"__metadata": {
+		"uri": "UsageOrtSet(OrtId='OrtId%208',ProjectHeaderId='HeaderId%208')",
+		"type": "ZTSH_SRV.UsageOrt"
+	},
+	"ProjectHdr": {
+		"__deferred": {
+			"uri": "UsageOrtSet(OrtId='OrtId%208',ProjectHeaderId='HeaderId%208')/ProjectHdr"
+		}
+	},
+	"Ort": {
+		"__deferred": {
+			"uri": "UsageOrtSet(OrtId='OrtId%208',ProjectHeaderId='HeaderId%208')/Ort"
+		}
+	}
+}, {
+	"OrtId": "OrtId 9",
+	"OrtText": "OrtText 9",
+	"ProjectHeaderId": "HeaderId 9",
+	"Freq": 100,
+	"Fkm": 5023.77,
+	"FStu": 1411.94,
+	"__metadata": {
+		"uri": "UsageOrtSet(OrtId='OrtId%209',ProjectHeaderId='HeaderId%209')",
+		"type": "ZTSH_SRV.UsageOrt"
+	},
+	"ProjectHdr": {
+		"__deferred": {
+			"uri": "UsageOrtSet(OrtId='OrtId%209',ProjectHeaderId='HeaderId%209')/ProjectHdr"
+		}
+	},
+	"Ort": {
+		"__deferred": {
+			"uri": "UsageOrtSet(OrtId='OrtId%209',ProjectHeaderId='HeaderId%209')/Ort"
+		}
+	}
+}, {
+	"OrtId": "OrtId 10",
+	"OrtText": "OrtText 10",
+	"ProjectHeaderId": "HeaderId 10",
+	"Freq": 8688,
+	"Fkm": 5794.13,
+	"FStu": 8235.42,
+	"__metadata": {
+		"uri": "UsageOrtSet(OrtId='OrtId%2010',ProjectHeaderId='HeaderId%2010')",
+		"type": "ZTSH_SRV.UsageOrt"
+	},
+	"ProjectHdr": {
+		"__deferred": {
+			"uri": "UsageOrtSet(OrtId='OrtId%2010',ProjectHeaderId='HeaderId%2010')/ProjectHdr"
+		}
+	},
+	"Ort": {
+		"__deferred": {
+			"uri": "UsageOrtSet(OrtId='OrtId%2010',ProjectHeaderId='HeaderId%2010')/Ort"
+		}
+	}
+}]

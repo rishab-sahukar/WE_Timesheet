@@ -1,0 +1,1 @@
+{"type":"sap.web","builders":{"configs":{}},"runners":{"configs":{}},"attributes":{"sap.watt.common.setting":["{\"projectType\":[\"sap.watt.uitools.ide.web\",\"sap.watt.uitools.ide.fiori\"],\"hcpdeploy\":{\"account\":\"adb2d9465\",\"name\":\"westernachertimesheetv1\",\"lastVersionWeTriedToDeploy\":\"2023-11-20_1.5.2_v2\"}}"]},"description":"","mixinTypes":[]}

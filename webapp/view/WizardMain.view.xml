@@ -1,0 +1,198 @@
+<mvc:View xmlns:core="sap.ui.core" xmlns:mvc="sap.ui.core.mvc" xmlns="sap.m" xmlns:l="sap.ui.layout" xmlns:f="sap.ui.layout.form"
+	xmlns:custom="com.we.timesheet.customControl"
+	controllerName="com.we.timesheet.controller.WizardMain" xmlns:grid="sap.ui.layout.cssgrid"
+	xmlns:html="http://www.w3.org/1999/xhtml">
+	<Page id="idMain" title="Westernacher Timesheet">
+		<content>
+			<Wizard id="idWizard" complete=".onPressSave" finishButtonText="{i18n>Save}">
+				<WizardStep id="idFirst" title="Customer" validated="false" visible="true" activate="onActivateFirst" nextStep="idSecond">
+					<VBox class="sapUiSmallMarginBottom">
+						<Text text="{i18n>Step1Title}" maxLines="1"></Text>
+						<ComboBox id="idCustVal" width="22rem" selectionChange="onSelectingCustomer" placeholder="{i18n>CustomerNamePlaceholder}"
+							items="{ path: 'CustomerModel>/Customers' }" value="{placeHolder>/customercombobox}">
+							<core:Item key="{CustomerModel>WbsElementRoot}" text="{CustomerModel>Description}"/>
+						</ComboBox>
+						<List id="pspList" busyIndicatorDelay="0" growing="false" visible="false" headerText="PSP Item" mode="SingleSelectMaster"
+							noDataText="{i18n>PSPNotFoundMsg}" itemPress="onSelectPSP" items="{path: 'ProjectModel>/Projects'}">
+							<items>
+								<StandardListItem id="pspListItem" type="Active" title="{ProjectModel>ProjDesc}" description="{ProjectModel>WbsElement}"/>
+							</items>
+						</List>
+						<List class="sapUiNoContentPadding" id="pspLastUsedList" visible="true" headerText="{i18n>LastUsedPSPTitle}" mode="SingleSelectMaster"
+							growing="false" noDataText="{i18n>pspLastUsed_NoDataText}" itemPress="onSelectLastPSP" items="{path: 'LastPSP>/'}">
+							<items>
+								<StandardListItem id="pspLastUsedListItem" type="Active" title="{LastPSP>project}" description="{LastPSP>elem}"/>
+							</items>
+						</List>
+					</VBox>
+				</WizardStep>
+				<WizardStep id="idSecond" title="Place" validated="true" visible="true" optional="true" complete="onCompleteSecondStep"
+					activate="onActivateSecond" nextStep="idThird">
+					<VBox class="sapUiSmallMarginBottom">
+						<Text text="{i18n>Step2Title}"></Text>
+						<Label class="sapUiSmallMarginTop" text="{i18n>SelectLocation}"/>
+						<SegmentedButton id="idLocSegmentedButton" selectionChange="onChangePlace">
+							<items>
+								<SegmentedButtonItem key="idBtnHome" text="Home" id='idHome'/>
+								<SegmentedButtonItem key="idBtnOffice" text="Office" id='idOffice'/>
+								<!--<SegmentedButtonItem key="idBtnCust" text="Customer" />-->
+							</items>
+						</SegmentedButton>
+						<Panel id="idPanelPlace" visible="false" class="sapUiNoContentPadding">
+							<VBox width="100%" class="sapUiTinyMarginTop">
+								<ComboBox id="idOff" width="18rem" showSecondaryValues="true" placeholder="PSP's Frequent Locations" value="{placeHolder>/locationText}"
+									items="{ path: 'ortModel>/', sorter: {path:'Freq', descending:true} }" change="onSelectingLocation">
+									<core:ListItem key="{ortModel>OrtId}" text="{ortModel>OrtText}" additionalText="{ortModel>OrtId}"/>
+								</ComboBox>
+								<Link class="sapUiTinyMarginTop" text="{i18n>ShowAllLocationsTitle}" press="onPressLocationsDisplay"></Link>
+								<l:VerticalLayout class="sapUiTinyMarginTop" width="100%">
+									<Label text="{i18n>InvolvedTravel}"></Label>
+									<SegmentedButton id="idTravelSegmentButton" selectedKey="no" class="sapUiSizeCozy" selectionChange=".onChangeTravel">
+										<items>
+											<SegmentedButtonItem text="No" key="no"></SegmentedButtonItem>
+											<SegmentedButtonItem text="Yes" key="yes"></SegmentedButtonItem>
+										</items>
+									</SegmentedButton>
+								</l:VerticalLayout>
+								<VBox id="idReadings" visible="false">
+									<l:HorizontalLayout class="sapUiNoContentPadding sapUiNoMarginBegin">
+										<Label width="5rem" text="KM / Miles:" tooltip="{i18n>DistanceTooltip}"></Label>
+										<Label width="5rem" text="Travel time:" tooltip="{i18n>TimeTooltip}"></Label>
+									</l:HorizontalLayout>
+									<l:HorizontalLayout class="sapUiNoContentPadding sapUiNoMarginBegin">
+										<Input width="5rem" id="idTxtKM" value="{placeHolder>/fkm}" liveChange="onLiveChangeNumberInput"/>
+										<custom:DurationPicker id="idTxtTime" width="120px" minutesStep="30" displayFormat="HH:mm" valueFormat="HH:mm" value="{placeHolder>/fstu}"
+											change="validateFstu"></custom:DurationPicker>
+									</l:HorizontalLayout>
+									<l:HorizontalLayout class="sapUiNoContentPadding sapUiTinyMarginTop">
+										<Label width="5rem" text="Daily rate:" tooltip="Optional: Daily rate"></Label>
+										<Label width="10rem" text="Absence time:" tooltip="Optional: Absence Time in HH:mm"></Label>
+									</l:HorizontalLayout>
+									<l:HorizontalLayout class="sapUiNoContentPadding">
+										<Input width="5rem" id="idTxtRate" type="Number"
+											value="{path : 'placeHolder>/Tsatz', formatOptions:{maxFractionDigits: 2, roundingMode: 'away_from_zero'}}" valueLiveUpdate="true"
+											liveChange="onLiveChangeNumberInput"/>
+										<custom:DurationPicker id="idAbsenceTime" width="120px" minutesStep="30" displayFormat="HH:mm" valueFormat="HH:mm" support2400="true"
+											value="{placeHolder>/absenceTime}"></custom:DurationPicker>
+									</l:HorizontalLayout>
+								</VBox>
+								<l:VerticalLayout class="sapUiSmallMarginTop" width="100%">
+									<Label text="Expenses:" tooltip="Only for externals and freelancers"></Label>
+									<Input width="5rem" id="idExp" type="Number"
+										value="{path : 'placeHolder>/Nk', formatOptions:{maxFractionDigits: 2, roundingMode: 'away_from_zero'}}" valueLiveUpdate="true"
+										liveChange="onLiveChangeExpenceInput"/>
+								</l:VerticalLayout>
+							</VBox>
+						</Panel>
+					</VBox>
+				</WizardStep>
+				<WizardStep id="idThird" title="Task" validated="false" visible="true" complete="onCompleteThirdStep" activate="onActivateThird"
+					nextStep="idFirst" class="sapUiNoContentPadding">
+					<VBox class="sapUiSmallMarginBottom" width="100%">
+						<Text text="{i18n>Step3Title}" maxLines="1"></Text>
+						<l:Grid defaultSpan="XL4 L4 M6 S12" class="sapUiNoContentPadding sapUiNoMargin" containerQuery="true" vSpacing="2" hSpacing="2">
+							<VBox>
+								<VBox>
+									<items>
+										<Label width="6rem" text="Date:" tooltip="{i18n>DateWorkEntryTooltip}"></Label>
+										<DatePicker id="idDate" value="{ path: 'placeHolder>/dateWork', type: 'sap.ui.model.type.Date', formatOptions: {style:'full'}}"
+											change="onChangeDate"></DatePicker>
+									</items>
+								</VBox>
+								<l:HorizontalLayout class="sapUiSmallMarginTop" allowWrapping="true">
+									<grid:CSSGrid gridTemplateColumns="repeat(2, minmax(5.70rem, 9rem))" gridAutoFlow="Row">
+										<Label text="{i18n>From}" tooltip="{i18n>StartTimeTitleTooltip}" required="true">
+											<layoutData>
+												<grid:GridItemLayoutData gridColumn="1" gridRow="1"/>
+											</layoutData>
+										</Label>
+										<Label text="{i18n>To}" tooltip="{i18n>EndTimeTitleTooltip}" required="true">
+											<layoutData>
+												<grid:GridItemLayoutData gridColumn="2" gridRow="1"/>
+											</layoutData>
+										</Label>
+										<Label text="{i18n>Break}" tooltip="{i18n>BreakTooltip}">
+											<layoutData>
+												<grid:GridItemLayoutData gridColumn="3" gridRow="1"/>
+											</layoutData>
+										</Label>
+										<TimePicker id="TP1" minutesStep="5" displayFormat="HH:mm" valueFormat="HH:mm" change="onChangeStartTime" value="{placeHolder>/start}">
+											<layoutData>
+												<grid:GridItemLayoutData gridColumn="1" gridRow="2"/>
+											</layoutData>
+										</TimePicker>
+										<TimePicker id="TP2" minutesStep="5" displayFormat="HH:mm" valueFormat="HH:mm" change="onChangeEndTime" value="{placeHolder>/end}">
+											<layoutData>
+												<grid:GridItemLayoutData gridColumn="2" gridRow="2"/>
+											</layoutData>
+										</TimePicker>
+										<StepInput id="idBreak" min="0" max="1440" step="15" value="{placeHolder>/pause}" change="onChangeBreak">
+											<layoutData>
+												<grid:GridItemLayoutData gridColumn="3" gridRow="2"/>
+											</layoutData>
+										</StepInput>
+									</grid:CSSGrid>
+									<l:layoutData>
+										<l:GridData linebreak="true"/>
+									</l:layoutData>
+								</l:HorizontalLayout>
+								<l:VerticalLayout class="sapUiSmallMarginTop" width="100%">
+									<Label id="idExtRefLabel" text="{i18n>ExternalRef}" required="true" tooltip="External Reference is mandatory" visible="false"/>
+									<Input id="idExtRef" width="100%" visible="false" placeholder="{i18n>ExternalPlaceholder}"
+										value="{path:'placeHolder>/externalrefdesc', type:'sap.ui.model.type.String', constraints:{minLength:1}}"
+										liveChange="onChangeExtRefDescription"/>
+									<Label text="{i18n>Description}" required="true" tooltip="Description is mandatory"></Label>
+									<TextArea id="idDescr" rows="3" growing="true" growingMaxLines="10" width="100%" placeholder="{i18n>ActivitiesPlaceholder}"
+										value="{path:'placeHolder>/desc', type:'sap.ui.model.type.String', constraints:{minLength:1}}" liveChange="onChangeDescription"></TextArea>
+									<l:layoutData>
+										<l:GridData linebreak="true"/>
+									</l:layoutData>
+								</l:VerticalLayout>
+							</VBox>
+							<VBox visible="{= !${device>/system/phone}}">
+								<Table id="idTableSavedEntries" items="{path:'/WorkEntrySet', suspended: true}">
+									<headerToolbar>
+										<OverflowToolbar>
+											<content>
+												<Title text="{i18n>WorkEntriesTableTitle}"/>
+											</content>
+										</OverflowToolbar>
+									</headerToolbar>
+									<columns>
+										<Column width="15rem">
+											<Label text="{i18n>WorkTimeColumn}"/>
+										</Column>
+										<Column width="20rem">
+											<Label text="{i18n>DescriptionColumn}"/>
+										</Column>
+										<Column width="10rem">
+											<Label text="PSP"/>
+										</Column>
+									</columns>
+									<items>
+										<ColumnListItem>
+											<cells>
+												<ObjectAttribute text="{parts: [{path:'StartTime'}, {path: 'EndTime' }, {path: 'Pause' }], formatter:'.formatter.timeFormat'}"></ObjectAttribute>
+												<Text text="{ShortText}"></Text>
+												<Text text="{WbsElement}"></Text>
+											</cells>
+										</ColumnListItem>
+									</items>
+								</Table>
+							</VBox>
+						</l:Grid>
+					</VBox>
+				</WizardStep>
+			</Wizard>
+		</content>
+		<footer>
+			<Toolbar>
+				<Button id="idCancelBtn" text="{i18n>Cancel}" type="Ghost" icon="sap-icon://nav-back" press="onPressCancel"></Button>
+				<ToolbarSpacer></ToolbarSpacer>
+				<Button id="messagePopoverBtn" icon="sap-icon://message-popup" type="Emphasized" text="{=${message>/}.length}"
+					visible="{= ${message>/}.length > 0 }" press="handleMessagePopoverPress"/>
+				<!--	<Button id="BtnStepProceed" press="onPressStepProceed" text="Proceed to Next Step" type="Emphasized"></Button>-->
+			</Toolbar>
+		</footer>
+	</Page>
+</mvc:View>

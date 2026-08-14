@@ -1,0 +1,17 @@
+<core:FragmentDefinition xmlns:core="sap.ui.core" xmlns:f="sap.ui.layout.form" xmlns:l="sap.ui.layout" xmlns="sap.m">
+	<Dialog draggable="true" resizable="false" horizontalScrolling="false" id="idCloneData" showHeader="true" stretch="false"
+		title="Create another item" type="Standard" verticalScrolling="true" contentWidth="70%" xmlns:core="sap.ui.core" xmlns:t="sap.ui.table"
+		xmlns:form="sap.ui.layout.form" xmlns:l="sap.ui.layout" xmlns="sap.m">
+	
+		<VBox justifyContent="Center" alignItems="Center" class="sapUiSmallMargin">
+			<Text text="What do you want to clone?" class="sapUiSmallMarginBottom"/>
+			<l:VerticalLayout>
+				<CheckBox id="idCloneCustomer" useEntireWidth="true" textAlign="Begin" text="Customer" class="sapUiTinyMarginBottom"></CheckBox>
+				<CheckBox id="idCloneAll" useEntireWidth="true" textAlign="Begin" text="All" class="sapUiTinyMarginBottom"></CheckBox>
+			</l:VerticalLayout>	
+			<Button text="Clone" press=".onPressClone"  type="Emphasized"/>
+			<Button text="Close" press=".handleCloseCloneOption" />
+		</VBox>
+		
+	</Dialog>
+</core:FragmentDefinition>

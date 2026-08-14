@@ -1,0 +1,22 @@
+<core:FragmentDefinition xmlns:core="sap.ui.core" xmlns:f="sap.ui.layout.form" xmlns:l="sap.ui.layout" xmlns="sap.m"
+	xmlns:u="sap.ui.unified">
+	<Dialog draggable="true" resizable="false" horizontalScrolling="false" id="idReportAbsence" showHeader="true" stretch="false"
+		title="Report Absence" type="Standard" verticalScrolling="false" contentWidth="300px" xmlns:core="sap.ui.core"
+		xmlns:form="sap.ui.layout.form" xmlns:l="sap.ui.layout" xmlns="sap.m">
+		<content>
+			<SegmentedButton id="idReportAb" selectionChange="onModeChange" selectedKey="VC" class="sapUiSmallMarginEnd"  width="320px">
+				<items>
+					<SegmentedButtonItem icon="sap-icon://general-leave-request" text="Vacation" key="VC" width="160px"/>
+					<SegmentedButtonItem icon="sap-icon://bed" text="Sick Leave" key="SL" width="160px"/>
+				</items>
+			</SegmentedButton>
+			<u:Calendar id="calendar" select="handleCalendarSelect" intervalSelection="false" singleSelection="false"/>
+		</content>
+		<beginButton>
+			<Button text="Save Absence" press="onPressSaveAbsence" width="150px" type="Emphasized"/>
+		</beginButton>
+		<endButton>
+			<Button text="Cancel" press="onPressNo" width="150px"/>
+		</endButton>
+	</Dialog>
+</core:FragmentDefinition>

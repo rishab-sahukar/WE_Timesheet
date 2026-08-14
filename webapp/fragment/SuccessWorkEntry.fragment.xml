@@ -1,0 +1,13 @@
+<core:FragmentDefinition xmlns:core="sap.ui.core" xmlns:l="sap.ui.layout" xmlns="sap.m">
+	<Dialog afterOpen=".onSuccessEntry" contentWidth="70%" draggable="true" state="Success" title="Success" titleAlignment="Center">
+		<VBox justifyContent="Center" alignItems="Center" class="sapUiSmallMargin" >
+			<Text class="sapUiSmallMarginBottom" text="Timesheet Entry Saved!"></Text>
+			<ProgressIndicator id="idProgressBar"  percentValue="0"  showValue="true" width="16rem"
+						state="None"/>
+			<Text id="idProgressTextSucc" class="sapUiSmallMarginBottom"></Text>
+			<Button type="Emphasized" text="Create another item" press=".onPressCreateAnother"></Button>
+			<Button text="Return to overview" press=".onPressOverview"></Button>
+		</VBox>
+	</Dialog>
+
+</core:FragmentDefinition>

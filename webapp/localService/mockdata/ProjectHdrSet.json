@@ -1,0 +1,121 @@
+[{
+	"Headerid": "HeaderId 1",
+	"Description": "Bosch",
+	"__metadata": {
+		"uri": "ProjectHdrSet('HeaderId%201')",
+		"type": "ZTSH_SRV.ProjectHdr"
+	},
+	"ProjectSet": {
+		"__deferred": {
+			"uri": "ProjectHdrSet('HeaderId%201')/ProjectSet"
+		}
+	}
+}, {
+	"Headerid": "HeaderId 2",
+	"Description": "IBM",
+	"__metadata": {
+		"uri": "ProjectHdrSet('HeaderId%202')",
+		"type": "ZTSH_SRV.ProjectHdr"
+	},
+	"ProjectSet": {
+		"__deferred": {
+			"uri": "ProjectHdrSet('HeaderId%202')/ProjectSet"
+		}
+	}
+}, {
+	"Headerid": "HeaderId 3",
+	"Description": "SAP",
+	"__metadata": {
+		"uri": "ProjectHdrSet('HeaderId%203')",
+		"type": "ZTSH_SRV.ProjectHdr"
+	},
+	"ProjectSet": {
+		"__deferred": {
+			"uri": "ProjectHdrSet('HeaderId%203')/ProjectSet"
+		}
+	}
+}, {
+	"Headerid": "HeaderId 4",
+	"Description": "Westernacher",
+	"__metadata": {
+		"uri": "ProjectHdrSet('HeaderId%204')",
+		"type": "ZTSH_SRV.ProjectHdr"
+	},
+	"ProjectSet": {
+		"__deferred": {
+			"uri": "ProjectHdrSet('HeaderId%204')/ProjectSet"
+		}
+	}
+}, {
+	"Headerid": "HeaderId 5",
+	"Description": "Description 5",
+	"__metadata": {
+		"uri": "ProjectHdrSet('HeaderId%205')",
+		"type": "ZTSH_SRV.ProjectHdr"
+	},
+	"ProjectSet": {
+		"__deferred": {
+			"uri": "ProjectHdrSet('HeaderId%205')/ProjectSet"
+		}
+	}
+}, {
+	"Headerid": "HeaderId 6",
+	"Description": "Description 6",
+	"__metadata": {
+		"uri": "ProjectHdrSet('HeaderId%206')",
+		"type": "ZTSH_SRV.ProjectHdr"
+	},
+	"ProjectSet": {
+		"__deferred": {
+			"uri": "ProjectHdrSet('HeaderId%206')/ProjectSet"
+		}
+	}
+}, {
+	"Headerid": "HeaderId 7",
+	"Description": "Description 7",
+	"__metadata": {
+		"uri": "ProjectHdrSet('HeaderId%207')",
+		"type": "ZTSH_SRV.ProjectHdr"
+	},
+	"ProjectSet": {
+		"__deferred": {
+			"uri": "ProjectHdrSet('HeaderId%207')/ProjectSet"
+		}
+	}
+}, {
+	"Headerid": "HeaderId 8",
+	"Description": "Description 8",
+	"__metadata": {
+		"uri": "ProjectHdrSet('HeaderId%208')",
+		"type": "ZTSH_SRV.ProjectHdr"
+	},
+	"ProjectSet": {
+		"__deferred": {
+			"uri": "ProjectHdrSet('HeaderId%208')/ProjectSet"
+		}
+	}
+}, {
+	"Headerid": "HeaderId 9",
+	"Description": "Description 9",
+	"__metadata": {
+		"uri": "ProjectHdrSet('HeaderId%209')",
+		"type": "ZTSH_SRV.ProjectHdr"
+	},
+	"ProjectSet": {
+		"__deferred": {
+			"uri": "ProjectHdrSet('HeaderId%209')/ProjectSet"
+		}
+	}
+}, {
+	"Headerid": "HeaderId 10",
+	"Description": "Description 10",
+	"__metadata": {
+		"uri": "ProjectHdrSet('HeaderId%2010')",
+		"type": "ZTSH_SRV.ProjectHdr"
+	},
+	"ProjectSet": {
+		"__deferred": {
+			"uri": "ProjectHdrSet('HeaderId%2010')/ProjectSet"
+		}
+	}
+}]

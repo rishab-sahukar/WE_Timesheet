@@ -1,0 +1,22 @@
+<core:FragmentDefinition xmlns="sap.m" xmlns:core="sap.ui.core" xmlns:u="sap.ui.unified">
+	<u:Menu itemSelect="handleMenuItemPress">
+		<u:MenuItem text="Edit" id="idMenuItemEdit" icon="sap-icon://edit" select="onPressEdit"/>
+		<u:MenuItem text="Copy" id="idMenuItemCopy" icon="sap-icon://copy" select="onPressCopy"/>
+		<u:MenuItem text="Delete" id="idMenuItemDelete" icon="sap-icon://delete" select="onPressDelete"/>
+		<!--	<u:MenuItem text="Cancel" startsSection="true"/>
+		<u:MenuItem text="My 5th Item"/>
+		<u:MenuTextFieldItem label="Find" enabled="true" startsSection="true" icon="sap-icon://filter"/>-->
+	</u:Menu>
+	<!--	<ResponsivePopover title="" class="sapUiPopupWithPadding" placement="Bottom">
+		<beginButton>
+			<Button text="Action-A" press="handleCloseButton"/>
+		</beginButton>
+		<endButton>
+			<Button text="Action-B" press="handleCloseButton"/>
+		</endButton>
+		<content>
+				<Button text="Action-A" press="handleCloseButton"/>
+			<Button text="Action-B" press="handleCloseButton"/>
+		</content>
+	</ResponsivePopover>-->
+</core:FragmentDefinition>

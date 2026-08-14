@@ -1,0 +1,85 @@
+<edmx:Edmx xmlns:edmx="http://schemas.microsoft.com/ado/2007/06/edmx"
+	xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata" xmlns:sap="http://www.sap.com/Protocols/SAPData" Version="1.0">
+	<edmx:DataServices m:DataServiceVersion="2.0">
+		<Schema xmlns="http://schemas.microsoft.com/ado/2008/09/edm" Namespace="ZTSH_SRV" xml:lang="en" sap:schema-version="1">
+			<EntityType Name="Project" sap:content-version="1">
+				<Key><PropertyRef Name="WbsElement"/></Key><Property Name="HeaderId" Type="Edm.String" Nullable="false" MaxLength="4" sap:unicode="false" sap:label="HeaderId" sap:creatable="false"
+					sap:updatable="false" sap:sortable="false" sap:filterable="false"/><Property Name="WbsElement" Type="Edm.String" Nullable="false" MaxLength="24" sap:unicode="false" sap:label="WBS Element"
+					sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/><Property Name="ProjDesc" Type="Edm.String" Nullable="false" MaxLength="100" sap:unicode="false" sap:label="Text" sap:creatable="false"
+					sap:updatable="false" sap:sortable="false" sap:filterable="false"/><Property Name="DatAb" Type="Edm.DateTime" Nullable="false" Precision="7" sap:unicode="false" sap:label="Valid From" sap:creatable="false"
+					sap:updatable="false" sap:sortable="false" sap:filterable="false"/><Property Name="DatBi" Type="Edm.DateTime" Nullable="false" Precision="7" sap:unicode="false" sap:label="Valid To" sap:creatable="false"
+					sap:updatable="false" sap:sortable="false" sap:filterable="false"/><Property Name="Billable" Type="Edm.Boolean" Nullable="false" sap:unicode="false" sap:label="Billable" sap:creatable="false"
+					sap:updatable="false" sap:sortable="false" sap:filterable="false"/><NavigationProperty Name="ProjectHdr" Relationship="ZTSH_SRV.ProjectHdr2Project" FromRole="ToRole_ProjectHdr2Project"
+					ToRole="FromRole_ProjectHdr2Project"/></EntityType>
+			<EntityType Name="WorkEntry" sap:content-version="1">
+				<Key><PropertyRef Name="RowNo"/></Key><Property Name="RowNo" Type="Edm.String" Nullable="false" MaxLength="6" sap:unicode="false" sap:creatable="false" sap:updatable="false"
+					sap:sortable="false" sap:filterable="false"/><Property Name="WorkDate" Type="Edm.DateTime" Nullable="false" Precision="7" sap:unicode="false" sap:label="Date" sap:updatable="false"
+					sap:sortable="false" sap:filterable="false"/><Property Name="WbsElement" Type="Edm.String" Nullable="false" MaxLength="24" sap:unicode="false" sap:label="WBS Element"
+					sap:updatable="false" sap:sortable="false" sap:filterable="false"/><Property Name="Ort" Type="Edm.String" MaxLength="10" sap:unicode="false" sap:label="City" sap:updatable="false" sap:sortable="false"
+					sap:filterable="false"/><Property Name="StartTime" Type="Edm.Time" Nullable="false" Precision="0" sap:unicode="false" sap:label="Start time" sap:updatable="false"
+					sap:sortable="false" sap:filterable="false"/><Property Name="EndTime" Type="Edm.Time" Nullable="false" Precision="0" sap:unicode="false" sap:label="End time" sap:updatable="false"
+					sap:sortable="false" sap:filterable="false"/><Property Name="Pause" Type="Edm.Decimal" Precision="3" Scale="0" sap:unicode="false" sap:label="Work break" sap:updatable="false"
+					sap:sortable="false" sap:filterable="false"/><Property Name="Fstu" Type="Edm.Decimal" Precision="3" Scale="0" sap:unicode="false" sap:label="Travel time" sap:updatable="false"
+					sap:sortable="false" sap:filterable="false"/><Property Name="Fkm" Type="Edm.Decimal" Precision="15" Scale="3" sap:unicode="false" sap:label="Number (unit)" sap:updatable="false"
+					sap:sortable="false" sap:filterable="false"/><Property Name="Nk" Type="Edm.Time" Precision="0" sap:unicode="false" sap:label="Absence" sap:updatable="false" sap:sortable="false"
+					sap:filterable="false"/><Property Name="Tsatz" Type="Edm.Decimal" Nullable="false" Precision="15" Scale="3" sap:unicode="false" sap:label="Number (unit)"
+					sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/><Property Name="Kzrz" Type="Edm.String" MaxLength="5" sap:unicode="false" sap:label="Absence" sap:updatable="false" sap:sortable="false"
+					sap:filterable="false"/><Property Name="ShortText" Type="Edm.String" Nullable="false" MaxLength="1000" sap:unicode="false" sap:label="Langtext"
+					sap:updatable="false" sap:sortable="false" sap:filterable="false"/><Property Name="WorkDuration" Type="Edm.Float" Nullable="false" sap:unicode="false" sap:label="Work Duration" sap:creatable="false"
+					sap:updatable="false" sap:sortable="false" sap:filterable="false"/></EntityType>
+			<EntityType Name="Ort" sap:content-version="1">
+				<Key><PropertyRef Name="OrtId"/></Key><Property Name="OrtId" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="City" sap:creatable="false"
+					sap:updatable="false" sap:sortable="false" sap:filterable="false"/><Property Name="Fkm" Type="Edm.Decimal" Nullable="false" Precision="15" Scale="3" sap:unicode="false" sap:label="Number (unit)"
+					sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/><Property Name="Fstu" Type="Edm.Decimal" Nullable="false" Precision="4" Scale="2" sap:unicode="false" sap:label="Hours"
+					sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/><Property Name="OrtText" Type="Edm.String" Nullable="false" MaxLength="40" sap:unicode="false" sap:label="Ort_Text" sap:creatable="false"
+					sap:updatable="false" sap:sortable="false" sap:filterable="false"/><NavigationProperty Name="UsageOrtSet" Relationship="ZTSH_SRV.Ort2UsageOrt" FromRole="FromRole_Ort2UsageOrt" ToRole="ToRole_Ort2UsageOrt"/></EntityType>
+			<EntityType Name="ProjectHdr" sap:content-version="1">
+				<Key><PropertyRef Name="HeaderiId"/></Key><Property Name="HeaderiId" Type="Edm.String" Nullable="false" MaxLength="4" sap:unicode="false" sap:label="Proj Hdr ID"
+					sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/><Property Name="Description" Type="Edm.String" Nullable="false" MaxLength="30" sap:unicode="false" sap:label="ProjHdrDesc"
+					sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/><NavigationProperty Name="UsageOrtSet" Relationship="ZTSH_SRV.ProjectHdr2UsageOrt" FromRole="FromRole_ProjectHdr2UsageOrt"
+					ToRole="ToRole_ProjectHdr2UsageOrt"/><NavigationProperty Name="ProjectSet" Relationship="ZTSH_SRV.ProjectHdr2Project" FromRole="FromRole_ProjectHdr2Project"
+					ToRole="ToRole_ProjectHdr2Project"/></EntityType>
+			<EntityType Name="UsageOrt" sap:content-version="1">
+				<Key><PropertyRef Name="OrtId"/><PropertyRef Name="ProjectHeaderId"/></Key><Property Name="OrtId" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="City" sap:creatable="false"
+					sap:updatable="false" sap:sortable="false" sap:filterable="false"/><Property Name="OrtText" Type="Edm.String" Nullable="false" MaxLength="40" sap:unicode="false" sap:label="Ort_Text" sap:creatable="false"
+					sap:updatable="false" sap:sortable="false" sap:filterable="false"/><Property Name="ProjectHeaderId" Type="Edm.String" Nullable="false" MaxLength="4" sap:unicode="false" sap:label="HeaderID"
+					sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/><Property Name="Freq" Type="Edm.Int16" Nullable="false" sap:unicode="false" sap:label="Frequency" sap:creatable="false"
+					sap:updatable="false" sap:sortable="false" sap:filterable="false"/><Property Name="Fkm" Type="Edm.Decimal" Nullable="false" Precision="15" Scale="3" sap:unicode="false" sap:label="FKm" sap:creatable="false"
+					sap:updatable="false" sap:sortable="false" sap:filterable="false"/><Property Name="FStu" Type="Edm.Decimal" Nullable="false" Precision="4" Scale="2" sap:unicode="false" sap:label="FStu" sap:creatable="false"
+					sap:updatable="false" sap:sortable="false" sap:filterable="false"/><NavigationProperty Name="ProjectHdr" Relationship="ZTSH_SRV.ProjectHdr2UsageOrt" FromRole="ToRole_ProjectHdr2UsageOrt"
+					ToRole="FromRole_ProjectHdr2UsageOrt"/><NavigationProperty Name="Ort" Relationship="ZTSH_SRV.Ort2UsageOrt" FromRole="ToRole_Ort2UsageOrt" ToRole="FromRole_Ort2UsageOrt"/></EntityType>
+			<ComplexType Name="ZTSH_CT_FNC_IMPORT_RETURN_PARAM"><Property Name="RCode" Type="Edm.Int16" Nullable="false" sap:label="Signed INT2 / int16" sap:creatable="false" sap:updatable="false"
+				sap:sortable="false" sap:filterable="false"/><Property Name="Description" Type="Edm.String" Nullable="false" sap:creatable="false" sap:updatable="false" sap:sortable="false"
+				sap:filterable="false"/></ComplexType>
+			<Association Name="ProjectHdr2UsageOrt" sap:content-version="1"><End Type="ZTSH_SRV.ProjectHdr" Multiplicity="1" Role="FromRole_ProjectHdr2UsageOrt"/><End Type="ZTSH_SRV.UsageOrt" Multiplicity="*" Role="ToRole_ProjectHdr2UsageOrt"/>
+				<ReferentialConstraint>
+					<Principal Role="FromRole_ProjectHdr2UsageOrt"><PropertyRef Name="HeaderiId"/></Principal>
+					<Dependent Role="ToRole_ProjectHdr2UsageOrt"><PropertyRef Name="ProjectHeaderId"/></Dependent>
+				</ReferentialConstraint>
+			</Association>
+			<Association Name="ProjectHdr2Project" sap:content-version="1"><End Type="ZTSH_SRV.ProjectHdr" Multiplicity="1" Role="FromRole_ProjectHdr2Project"/><End Type="ZTSH_SRV.Project" Multiplicity="*" Role="ToRole_ProjectHdr2Project"/>
+				<ReferentialConstraint>
+					<Principal Role="FromRole_ProjectHdr2Project"><PropertyRef Name="HeaderiId"/></Principal>
+					<Dependent Role="ToRole_ProjectHdr2Project"><PropertyRef Name="HeaderId"/></Dependent>
+				</ReferentialConstraint>
+			</Association>
+			<Association Name="Ort2UsageOrt" sap:content-version="1"><End Type="ZTSH_SRV.Ort" Multiplicity="1" Role="FromRole_Ort2UsageOrt"/><End Type="ZTSH_SRV.UsageOrt" Multiplicity="*" Role="ToRole_Ort2UsageOrt"/>
+				<ReferentialConstraint>
+					<Principal Role="FromRole_Ort2UsageOrt"><PropertyRef Name="OrtId"/></Principal>
+					<Dependent Role="ToRole_Ort2UsageOrt"><PropertyRef Name="OrtId"/></Dependent>
+				</ReferentialConstraint>
+			</Association>
+			<EntityContainer Name="ZTSH_SRV_Entities" m:IsDefaultEntityContainer="true" sap:supported-formats="atom json xlsx"><EntitySet Name="ProjectSet" EntityType="ZTSH_SRV.Project" sap:creatable="false" sap:updatable="false" sap:deletable="false"
+				sap:pageable="false" sap:content-version="1"/><EntitySet Name="WorkEntrySet" EntityType="ZTSH_SRV.WorkEntry" sap:creatable="false" sap:updatable="false" sap:deletable="false"
+				sap:pageable="false" sap:content-version="1"/><EntitySet Name="OrtSet" EntityType="ZTSH_SRV.Ort" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false"
+				sap:content-version="1"/><EntitySet Name="ProjectHdrSet" EntityType="ZTSH_SRV.ProjectHdr" sap:creatable="false" sap:updatable="false" sap:deletable="false"
+				sap:pageable="false" sap:content-version="1"/><EntitySet Name="UsageOrtSet" EntityType="ZTSH_SRV.UsageOrt" sap:creatable="false" sap:updatable="false" sap:deletable="false"
+				sap:pageable="false" sap:content-version="1"/>
+				<AssociationSet Name="ProjectHdr2UsageOrtSet" Association="ZTSH_SRV.ProjectHdr2UsageOrt" sap:creatable="false" sap:updatable="false"
+					sap:deletable="false" sap:content-version="1"><End EntitySet="ProjectHdrSet" Role="FromRole_ProjectHdr2UsageOrt"/><End EntitySet="UsageOrtSet" Role="ToRole_ProjectHdr2UsageOrt"/></AssociationSet>
+				<AssociationSet Name="ProjectHdr2ProjectSet" Association="ZTSH_SRV.ProjectHdr2Project" sap:creatable="false" sap:updatable="false"
+					sap:deletable="false" sap:content-version="1"><End EntitySet="ProjectHdrSet" Role="FromRole_ProjectHdr2Project"/><End EntitySet="ProjectSet" Role="ToRole_ProjectHdr2Project"/></AssociationSet>
+				<AssociationSet Name="Ort2UsageOrtSet" Association="ZTSH_SRV.Ort2UsageOrt" sap:creatable="false" sap:updatable="false" sap:deletable="false"
+					sap:content-version="1"><End EntitySet="OrtSet" Role="FromRole_Ort2UsageOrt"/><End EntitySet="UsageOrtSet" Role="ToRole_Ort2UsageOrt"/></AssociationSet><FunctionImport Name="ZTSH_Submit_WorkEntrys" ReturnType="Collection(ZTSH_SRV.ZTSH_CT_FNC_IMPORT_RETURN_PARAM)" m:HttpMethod="GET"/></EntityContainer><atom:link xmlns:atom="http://www.w3.org/2005/Atom" rel="self" href="./sap/ZTSH_SRV/$metadata"/><atom:link xmlns:atom="http://www.w3.org/2005/Atom" rel="latest-version" href="./sap/ZTSH_SRV/$metadata"/></Schema>
+	</edmx:DataServices>
+</edmx:Edmx>

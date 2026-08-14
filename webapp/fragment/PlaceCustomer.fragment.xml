@@ -1,0 +1,31 @@
+<core:FragmentDefinition xmlns:core="sap.ui.core" xmlns:l="sap.ui.layout" xmlns:lf="sap.ui.layout.form" xmlns:f="sap.ui.layout.form" xmlns="sap.m">
+	<l:VerticalLayout id="idvboxCust"  class="sapUiNoContentPadding">
+		<ComboBox id="idCust" showSecondaryValues= "true" value="{task>/Ort}" items="{ path: 'ortModel>/'}">
+			<core:ListItem key="{ortModel>OrtId}" text="{ortModel>OrtText}" additionalText= "{ortModel>OrtId}"/>
+		</ComboBox>
+		<Link 
+				text="Or add a new Location"
+				press="addCustomerLoc" >
+		</Link>
+		<Label text="Involved Travel:"></Label>
+		<SegmentedButton selectedKey="None">
+			<items>
+				<SegmentedButtonItem text="None" key="None"></SegmentedButtonItem>
+				<SegmentedButtonItem text="One Way" key="one"></SegmentedButtonItem>
+				<SegmentedButtonItem text="Both Ways" key="both"></SegmentedButtonItem>
+			</items>
+		</SegmentedButton>
+		<VBox>
+			<l:HorizontalLayout class="sapUiNoContentPadding sapUiNoMarginBegin">
+				<Label width="5rem" text="kilometers:"></Label>
+				<Label width="5rem" text="Time spent:"></Label>
+				<Label width="5rem" text="Daily rate:"></Label>
+			</l:HorizontalLayout>
+			<l:HorizontalLayout class="sapUiNoContentPadding sapUiNoMarginBegin">
+				<Input width="5rem" id="idTxtKM" value="{ortModel>/Fkm}"/>
+				<Input width="5rem" id="idTxtTime" value="{ortModel>/FStu}"/>
+				<Input width="5rem" id="idTxtRate"/>
+			</l:HorizontalLayout>
+		</VBox>
+	</l:VerticalLayout>
+</core:FragmentDefinition>

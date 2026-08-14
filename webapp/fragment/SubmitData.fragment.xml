@@ -1,0 +1,129 @@
+<core:FragmentDefinition xmlns:core="sap.ui.core" xmlns:f="sap.ui.layout.form" xmlns:l="sap.ui.layout" xmlns="sap.m">
+	<Dialog draggable="true" resizable="false" horizontalScrolling="true" id="idSubmitData" showHeader="true" stretch="false"
+		title="Overview of Work Entries" type="Standard" verticalScrolling="true" contentWidth="900px" xmlns:core="sap.ui.core"
+		xmlns:t="sap.ui.table" xmlns:form="sap.ui.layout.form" xmlns:l="sap.ui.layout" xmlns="sap.m">
+		<!--	<Dialog draggable="true" resizable="true" contentWidth="35rem" title="Create another item">-->
+		<l:Grid width="auto" hSpacing="2" defaultSpan="L12 M12 S12">
+			<l:content>
+				<!--	<f:SimpleForm layout="ResponsiveGridLayout" labelSpanXL="-1" labelSpanL="12" labelSpanM="12" labelSpanS="12" adjustLabelSpan="true"
+					emptySpanXL="-1" emptySpanL="0" emptySpanM="0" emptySpanS="0" columnsXL="3" columnsL="3" columnsM="3" singleContainerFullSize="false"
+					breakpointXL="1440" breakpointL="1024" breakpointM="600" editable="true">
+					<f:content>-->
+				<Label width="auto" text="Do you want to submit this entry?" design="Bold" class="marginTop"/>
+				<!--	<HBox>
+								<Label text="From: " class="padding"></Label>
+								<Text id="idWorkFrom"/>
+							</HBox>
+							<HBox>
+								<Label text="To: " class="padding"></Label>
+								<Text id="idWorkTill"/>
+							</HBox>-->
+				<!--	<t:Table class="sapUiSizeCompact" id="idTableSubmit" rows="{OverViewData>/OverViewData}" selectionMode="None" width="100%" sort="RCode">
+					<t:columns>
+						<t:Column width="27%">
+							<Text text="Work Date" class="columnHeader"/>
+							<t:template>
+								<Text text="{OverViewData>WorkDate}"/>
+							</t:template>
+						</t:Column>
+						<t:Column width="19%">
+							<Text text="Work Duration" class="columnHeader"/>
+							<t:template>
+								<Text text="{path: 'OverViewData>TotalHours', formatter: '.formatter.getPSTimeFormatter'}"/>
+							</t:template>
+						</t:Column>
+						<t:Column width="15%">
+							<Text text="Break" class="columnHeader"/>
+							<t:template>
+								<Text text="{path: 'OverViewData>TotalBreak', formatter: '.formatter.getPSTimeFormatter'}"/>
+							</t:template>
+						</t:Column>
+						<t:Column width="28%">
+							<Text text="Commute Distance(km)" class="columnHeader"/>
+							<t:template>
+								<Text text="{OverViewData>TotalDistance}"/>
+							</t:template>
+						</t:Column>
+						<t:Column width="25%">
+							<Text text="Commute time" class="columnHeader"/>
+							<t:template>
+								<Text text="{path: 'OverViewData>TotalTravellingTime', formatter: '.formatter.getPSTimeFormatter'}"/>
+							</t:template>
+						</t:Column>
+						<t:Column width="25%">
+							<Text text="Daily Rate" class="columnHeader"/>
+							<t:template>
+								<Text text="{OverViewData>DailyRate}"/>
+							</t:template>
+						</t:Column>
+						<t:Column width="25%">
+							<Text text="Absence Time" class="columnHeader"/>
+							<t:template>
+								<Text text="{path: 'OverViewData>AbsenceTime', formatter: '.formatter.getPSTimeFormatter'}"/>
+							</t:template>
+						</t:Column>
+						<t:Column width="25%">
+							<Text text="Expenses" class="columnHeader"/>
+							<t:template>
+								<Text text="{OverViewData>TotalExpenses}"/>
+							</t:template>
+						</t:Column>
+					</t:columns>
+				</t:Table>-->
+				<Table id="idOverviewTable" width="auto" items="{OverViewData>/OverViewData}">
+					<columns>
+						<Column width="7em"><Text text="Work Date"/>
+							<footer><Text text="Totals" class="footerAlign"/></footer>
+						</Column>
+						<Column width="7em"><Text text="Work Duration"/>
+							<footer><Text text="{path: 'OverViewData>TotalHours', formatter: '.formatter.sumWorkDuration'}"/></footer>
+						</Column>
+						<Column width="4em"><Text text="Break"/>
+							<footer><Text text="{path: 'OverViewData>TotalBreak', formatter: '.formatter.sumBreak'}"/></footer>
+						</Column>
+						<Column width="7em"><Text text="Travel Distance(km/miles)"/>
+							<footer><Text text="{path: 'OverViewData>TotalDistance', formatter: '.formatter.sumDistance'}"/></footer>
+						</Column>
+						<Column width="7em"><Text text="Travel time"/>
+							<footer><Text text="{path: 'OverViewData>TotalTravellingTime', formatter: '.formatter.sumTravelTime'}"/></footer>
+						</Column>
+						<Column width="7em"><Text text="Daily Rate"/>
+							<footer><Text text="{path: 'OverViewData>DailyRate', formatter: '.formatter.sumDailyRate'}"/></footer>
+						</Column>
+						<Column width="7em">
+							<Text text="Absence Time"/>
+							<footer><Text text="{path: 'OverViewData>AbsenceTime', formatter: '.formatter.sumAbsenceTime'}"/></footer>
+						</Column>
+						<Column width="7em">
+							<Text text="Expenses"/>
+							<footer><Text text="{path: 'OverViewData>TotalExpenses', formatter: '.formatter.sumAmount'}"/></footer>
+						</Column>
+					</columns>
+					<items>
+						<ColumnListItem>
+							<cells>
+								<Text text="{OverViewData>WorkDate}"/>
+								<Text text="{path: 'OverViewData>TotalHours', formatter: '.formatter.getPSTimeFormatter'}"/>
+								<Text text="{path: 'OverViewData>TotalBreak', formatter: '.formatter.getPSTimeFormatter'}"/>
+								<Text text="{OverViewData>TotalDistance}"/>
+								<Text text="{path: 'OverViewData>TotalTravellingTime', formatter: '.formatter.secToHHMM'}"/>
+								<Text text="{OverViewData>DailyRate}"/>
+								<Text text="{path: 'OverViewData>AbsenceTime', formatter: '.formatter.secToHHMM'}"/>
+								<Text text="{OverViewData>TotalExpenses}"/>
+							</cells>
+						</ColumnListItem>
+					</items>
+				</Table>
+				<Label width="auto" text="Note*: Entries once submitted are locked into the system and hence cannot be modified or deleted" design="Bold"/>
+				<!--	</f:content>
+				</f:SimpleForm>-->
+			</l:content>
+		</l:Grid>
+		<beginButton>
+			<Button icon="sap-icon://accept" text="Okay" id="idCancelConf" press="onSubmitCancelD" width="150px" type="Ghost"/>
+		</beginButton>
+		<endButton>
+			<Button icon="sap-icon://feeder-arrow" id="idSubmitConf" text="Submit" visible="false" press="onSubmit" width="150px" type="Emphasized"/>
+		</endButton>
+	</Dialog>
+</core:FragmentDefinition>

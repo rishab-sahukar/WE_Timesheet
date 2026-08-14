@@ -1,0 +1,15 @@
+<core:FragmentDefinition xmlns:core="sap.ui.core" xmlns:l="sap.ui.layout" xmlns="sap.m">
+	<SelectDialog	id="idLocationsAll"
+					title="Select Location" 
+					noDataText="No Locations Available"
+					growing="true"
+					growingThreshold="10"
+					cancel="handleCloseLocations"
+					confirm="handleConfirmLocations"
+					liveChange="handleSearchLocations"
+					search="handleSearchLocations"
+					items="{LocationsModel>/}">
+		
+		<StandardListItem title="{LocationsModel>OrtText}" description="{LocationsModel>OrtId}"></StandardListItem>
+	</SelectDialog>
+</core:FragmentDefinition>

@@ -1,0 +1,26 @@
+<mvc:View xmlns:core="sap.ui.core" xmlns:mvc="sap.ui.core.mvc" xmlns="sap.m"
+	controllerName="com.we.timesheet.controller.WizardCustomer" xmlns:html="http://www.w3.org/1999/xhtml">
+	<Panel>
+		<VBox>
+			<Text text="For whom did you work?" maxLines="1"></Text>
+			<ComboBox id="idCustVal" width="auto" change="onSelectingCustomer" placeholder="Enter Customer" items="{ path: '/ProjectHdrSet' }" value="{placeHolder>/customercombobox}">
+				<core:Item key="{HeaderiId}" text="{Description}"/>
+			</ComboBox>
+			<SegmentedButton id="idbill" selectedButton="none" selectionChange="onChangeBillable">
+				<items>
+					<SegmentedButtonItem id="btnBill" text="Billable" key="billable"></SegmentedButtonItem>
+					<SegmentedButtonItem id="btnNonBill" text="Non-Billable" key="nonbillable"></SegmentedButtonItem>
+				</items>
+			</SegmentedButton>
+			<List id="pspList" visible="true" headerText="PSP Item"  mode="SingleSelectMaster" growing="true" growingScrollToLoad="true" growingThreshold="4" noDataText="No PSP found for your selection" itemPress="onSelectPSP" items="{path: '/ProjectSet'}">
+				<items>
+					<StandardListItem type="Active" id="pspListItems"  title="{ProjDesc}" description="{WbsElement}"/>
+				</items>
+			</List>
+		
+			
+		</VBox>
+	</Panel>
+		
+	
+</mvc:View>

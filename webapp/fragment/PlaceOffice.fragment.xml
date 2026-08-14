@@ -1,0 +1,38 @@
+<core:FragmentDefinition xmlns:core="sap.ui.core" xmlns:l="sap.ui.layout" xmlns="sap.m">
+	<VBox width="100%" class="sapUiTinyMarginTop"  >
+		<ComboBox id="idOff" showSecondaryValues= "true" placeholder="Select Locations" value="{placeHolder>/locationText}" items="{ path: 'ortModel>/', sorter: {path:'Freq', descending:true} }" change="onSelectingLocation">
+			<core:ListItem key="{ortModel>OrtId}" text="{ortModel>OrtText}" additionalText= "{ortModel>OrtId}"/>
+		</ComboBox>
+		<Link	class="sapUiTinyMarginTop"
+				text="Show All Locations"
+				press="onPressLocationsDisplay" >
+		</Link>
+		<l:VerticalLayout class="sapUiSmallMarginTop" width="100%">
+			<Label text="Involved Travel:"></Label>
+			<SegmentedButton id="idTravelSegmentButton" selectedKey="no" class="sapUiSizeCozy" selectionChange=".onChangeTravel">
+				<items>
+					<SegmentedButtonItem text="No" key="no"></SegmentedButtonItem>
+					<SegmentedButtonItem text="Yes" key="yes"></SegmentedButtonItem>
+				</items>
+			</SegmentedButton>
+		</l:VerticalLayout>
+		
+		<VBox id="idReadings" visible="false">
+			<l:HorizontalLayout  class="sapUiNoContentPadding sapUiNoMarginBegin">
+				<Label width="5rem" text="kilometers:"></Label>
+				<Label width="5rem" text="Time spent:"></Label>
+				<Label width="5rem" text="Daily rate:"></Label>
+			</l:HorizontalLayout>
+			<l:HorizontalLayout class="sapUiNoContentPadding sapUiNoMarginBegin">
+				<Input width="5rem" id="idTxtKM"  value="{placeHolder>/fkm}"/>
+			<!--	<Input width="5rem" id="idTxtTime"  value="{placeHolder>/fstu}"/>-->
+				<MaskInput id="idTxtTime" width="5rem" mask="CC:CC"  placeholderSymbol="_" placeholder="HH:mm"  value="{path : 'placeHolder>/fstu'}" change="validateFstu">
+					<rules>
+						<MaskInputRule maskFormatSymbol="C" regex="[0-9]"/>
+					</rules>
+				</MaskInput>
+				<Input width="5rem" id="idTxtRate"/>
+			</l:HorizontalLayout>
+		</VBox>	
+	</VBox>
+</core:FragmentDefinition>

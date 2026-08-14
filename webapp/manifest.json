@@ -1,0 +1,185 @@
+{
+  "_version": "1.9.0",
+  "sap.app": {
+    "id": "com.we.timesheet",
+    "type": "application",
+    "i18n": "i18n/i18n.properties",
+    "title": "{{appTitle}}",
+    "description": "{{appDescription}}",
+    "applicationVersion": {
+      "version": "1.0.0"
+    },
+    "dataSources": {
+      "ZTSH_SRV": {
+        "uri": "/sap/opu/odata/sap/ZTSH_SRV/",
+        "type": "OData",
+        "settings": {
+          "localUri": "localService/ZTSH_SRV/metadata.xml"
+        }
+      }
+    },
+    "sourceTemplate": {
+      "id": "servicecatalog.connectivityComponentForManifest",
+      "version": "0.0.0",
+      "toolsId": "04beab5f-871e-4d8f-b638-c52d0c9b83b8"
+    }
+  },
+  "sap.ui": {
+    "technology": "UI5",
+    "fullWidth": true,
+    "icons": {
+      "icon": "sap-icon://task",
+      "favIcon": "",
+      "phone": "",
+      "phone@2": "",
+      "tablet": "",
+      "tablet@2": ""
+    },
+    "deviceTypes": {
+      "desktop": true,
+      "tablet": true,
+      "phone": true
+    }
+  },
+  "sap.ui5": {
+    "rootView": {
+      "viewName": "com.we.timesheet.view.App",
+      "type": "XML",
+      "async": true,
+      "id": "app"
+    },
+    "dependencies": {
+      "minUI5Version": "1.42.0",
+      "libs": {
+        "sap.ui.core": {},
+        "sap.m": {},
+        "sap.f": {}
+      }
+    },
+    "contentDensities": {
+      "compact": true,
+      "cozy": true
+    },
+    "models": {
+      "i18n": {
+        "type": "sap.ui.model.resource.ResourceModel",
+        "settings": {
+          "bundleName": "com.we.timesheet.i18n.i18n"
+        }
+      },
+      "CustomerModel": {
+        "type": "sap.ui.model.json.JSONModel"
+      },
+      "DateModel": {
+        "type": "sap.ui.model.json.JSONModel"
+      },
+      "": {
+        "type": "sap.ui.model.odata.v2.ODataModel",
+        "settings": {
+          "defaultOperationMode": "Server",
+          "defaultBindingMode": "OneWay",
+          "defaultCountMode": "None"
+        },
+        "dataSource": "ZTSH_SRV",
+        "preload": true
+      }
+    },
+    "routing": {
+      "config": {
+        "routerClass": "sap.m.routing.Router",
+        "viewType": "XML",
+        "viewPath": "com.we.timesheet.view",
+        "controlId": "app",
+        "controlAggregation": "pages",
+        "bypassed": {
+          "target": [
+            "notFound"
+          ]
+        },
+        "async": true
+      },
+      "routes": [
+        {
+          "pattern": "",
+          "name": "worklist",
+          "target": [
+            "worklist"
+          ]
+        },
+        {
+          "pattern": "createnew",
+          "name": "wizard",
+          "target": [
+            "WizardMain"
+          ]
+        },
+        {
+          "pattern": "wizardEdit",
+          "name": "wizardEdit",
+          "target": "WizardMain"
+        },
+        {
+          "pattern": "wizardClone",
+          "name": "wizardClone",
+          "target": "WizardMain"
+        },
+        {
+          "pattern": "worklistNav",
+          "name": "worklistNav",
+          "target": [
+            "worklistNav"
+          ]
+        }
+      ],
+      "targets": {
+        "worklist": {
+          "viewName": "Worklist",
+          "viewId": "worklist",
+          "viewLevel": 1,
+          "title": "{i18n>worklistViewTitle}"
+        },
+        "WizardMain": {
+          "viewType": "XML",
+          "viewName": "WizardMain",
+          "viewId": "idWizardMain",
+          "viewLevel": 2,
+          "clearTarget": "true"
+        },
+        "WizardEditMain": {
+          "viewType": "XML",
+          "viewName": "WizardMain",
+          "id": "idWizardMain"
+        },
+        "objectNotFound": {
+          "viewName": "ObjectNotFound",
+          "viewId": "objectNotFound"
+        },
+        "notFound": {
+          "viewName": "NotFound",
+          "viewId": "notFound"
+        },
+        "worklistNav": {
+          "viewName": "Worklist",
+          "viewId": "worklist",
+          "viewLevel": 3,
+          "title": "{i18n>worklistViewTitle}"
+        }
+      }
+    },
+    "resources": {
+      "css": [
+        {
+          "uri": "css/style.css"
+        }
+      ]
+    }
+  },
+  "sap.platform.hcp": {
+    "uri": "webapp",
+    "_version": "1.1.0"
+  },
+  "sap.cloud": {
+    "public": true,
+    "service": "comwetimesheet"
+  }
+}

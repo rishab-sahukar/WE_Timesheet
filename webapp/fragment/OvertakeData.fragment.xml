@@ -1,0 +1,17 @@
+<core:FragmentDefinition xmlns:core="sap.ui.core" xmlns:f="sap.ui.layout.form" xmlns:l="sap.ui.layout" xmlns="sap.m">
+	<Dialog draggable="true" resizable="false" horizontalScrolling="false" id="idOvertakeData" showHeader="true" stretch="false"
+		title="Create another item" type="Standard" verticalScrolling="true" contentWidth="70%" xmlns:core="sap.ui.core" xmlns:t="sap.ui.table"
+		xmlns:form="sap.ui.layout.form" xmlns:l="sap.ui.layout" xmlns="sap.m">
+	
+		<VBox justifyContent="Center" alignItems="Center" class="sapUiSmallMargin">
+			<Text text="Do you want to take over Data?" class="sapUiSmallMarginBottom"/>
+			<l:VerticalLayout>
+				<CheckBox id="idCheckCustomer" selected="true" useEntireWidth="true" textAlign="Begin" text="{i18n>customer}" class="sapUiTinyMarginBottom"></CheckBox>
+				<CheckBox id="idCheckPlace" selected="true" useEntireWidth="true" textAlign="Begin" text="{i18n>place}" class="sapUiTinyMarginBottom"></CheckBox>
+			</l:VerticalLayout>	
+			<Button text="Take over data" press=".onPressTakeOverData"  type="Emphasized"/>
+			<Button text="Close" press=".onPressNo" />
+		</VBox>
+		
+	</Dialog>
+</core:FragmentDefinition>

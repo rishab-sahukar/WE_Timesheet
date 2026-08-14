@@ -1,0 +1,17 @@
+<mvc:View xmlns:core="sap.ui.core" xmlns:mvc="sap.ui.core.mvc" xmlns="sap.m"
+	controllerName="com.we.timesheet.controller.WizardPlace" xmlns:html="http://www.w3.org/1999/xhtml">
+		<Panel>
+			<VBox>
+				<Text text="Where did you work?"></Text>	
+				<Label text="Select Location:"/>
+				<SegmentedButton id="idLocSegmentedButton" selectionChange="onChangePlace" >
+					<items>
+						<SegmentedButtonItem key="idBtnHome" text="Home" id='idHome'/>
+						<SegmentedButtonItem key="idBtnOffice" text="Office" id='idOffice'/>
+						<!--<SegmentedButtonItem key="idBtnCust" text="Customer" />-->
+					</items>
+				</SegmentedButton>
+				<Panel id="idPanelPlace" class="sapUiNoContentPadding"></Panel>
+			</VBox>	
+		</Panel>
+</mvc:View>

@@ -1,0 +1,31 @@
+<mvc:View xmlns:core="sap.ui.core" xmlns:mvc="sap.ui.core.mvc" xmlns="sap.m" xmlns:l="sap.ui.layout"
+	controllerName="com.we.timesheet.controller.WizardTask" xmlns:html="http://www.w3.org/1999/xhtml">
+	<Panel>
+		<VBox width="100%">
+			<Text text="What did you do?"></Text>
+			<l:VerticalLayout class="sapUiTinyMarginTop" width="100%">
+				<Label width="6rem" text="Date:" ></Label>
+				<DatePicker id="idDate" width="20rem" value="{ path: 'placeHolder>/dateWork', type: 'sap.ui.model.type.Date', formatOptions: {style:'full'}}" change="onChangeDate"></DatePicker>
+			</l:VerticalLayout>
+			<l:HorizontalLayout class="sapUiTinyMarginTop">
+				<Label class="sapUiTinyMarginEnd" width="10rem" text="From:"></Label>
+				<Label class="sapUiTinyMarginEnd" width="10rem" text="To:"></Label>
+				<Label class="sapUiTinyMarginEnd" width="6rem" text="Break:"></Label>
+			</l:HorizontalLayout>
+			<l:HorizontalLayout>
+				<TimePicker class="sapUiTinyMarginEnd" id="TP1" width="10rem" support2400="true" minutesStep="5" displayFormat="HH:mm" valueFormat="HH:mm" change="onChangeStartTime" value="{placeHolder>/start}"></TimePicker>
+				<TimePicker class="sapUiTinyMarginEnd" id="TP2" width="10rem" support2400="true" minutesStep="5" displayFormat="HH:mm" valueFormat="HH:mm" change="onChangeEndTime" value="{placeHolder>/end}"></TimePicker>
+				<MaskInput id="idBreak" width="6rem"  mask="CC:CC" placeholderSymbol="_" placeholder="HH:mm"  change="onChangeBreak" value="{placeHolder>/pause}">
+					<rules>
+						<MaskInputRule maskFormatSymbol="C" regex="[0-9]"/>
+					</rules>
+				</MaskInput>
+			</l:HorizontalLayout>
+			<l:VerticalLayout class="sapUiTinyMarginTop" width="100%">
+				<Label text="Description:" required="true"></Label>
+				<TextArea id="idDescr" growing="true" growingMaxLines="10" width="100%" value="{path:'placeHolder>/desc', type:'sap.ui.model.type.String', constraints:{minLength:2}}"></TextArea>
+			</l:VerticalLayout>
+					
+			</VBox>
+		</Panel>
+	</mvc:View>

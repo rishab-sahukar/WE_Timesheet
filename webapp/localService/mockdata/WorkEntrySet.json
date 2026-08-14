@@ -1,0 +1,191 @@
+[{
+	"RowNo": "RowNo 1",
+	"WorkDate": "/Date(1130491253000)/",
+	"WbsElement": "WbsElement 1",
+	"Ort": "Ort 1",
+	"StartTime": "PT0H2M39S",
+	"EndTime": "PT6H46M15S",
+	"Pause": "PT11H45M0S",
+	"Fstu": "PT19H56M47S",
+	"Fkm": 9.85,
+	"Nk": "PT7H3M28S",
+	"Tsatz": 416.31,
+	"Kzrz": "Kzrz 1",
+	"ShortText": "ShortText 1",
+	"WorkDuration": {},
+	"__metadata": {
+		"uri": "WorkEntrySet('RowNo%201')",
+		"type": "ZTSH_SRV.WorkEntry"
+	}
+}, {
+	"RowNo": "RowNo 2",
+	"WorkDate": "/Date(1542878453000)/",
+	"WbsElement": "WbsElement 2",
+	"Ort": "Ort 2",
+	"StartTime": "PT9H44M46S",
+	"EndTime": "PT8H36M41S",
+	"Pause": "PT7H17M39S",
+	"Fstu": "PT7H12M5S",
+	"Fkm": 6671.92,
+	"Nk": "PT16H27M32S",
+	"Tsatz": 2613.6,
+	"Kzrz": "Kzrz 2",
+	"ShortText": "ShortText 2",
+	"WorkDuration": {},
+	"__metadata": {
+		"uri": "WorkEntrySet('RowNo%202')",
+		"type": "ZTSH_SRV.WorkEntry"
+	}
+}, {
+	"RowNo": "RowNo 3",
+	"WorkDate": "/Date(1376558453000)/",
+	"WbsElement": "WbsElement 3",
+	"Ort": "Ort 3",
+	"StartTime": "PT12H58M13S",
+	"EndTime": "PT20H33M3S",
+	"Pause": "PT12H35M23S",
+	"Fstu": "PT1H38M22S",
+	"Fkm": 7960.43,
+	"Nk": "PT21H45M32S",
+	"Tsatz": 2584.86,
+	"Kzrz": "Kzrz 3",
+	"ShortText": "ShortText 3",
+	"WorkDuration": {},
+	"__metadata": {
+		"uri": "WorkEntrySet('RowNo%203')",
+		"type": "ZTSH_SRV.WorkEntry"
+	}
+}, {
+	"RowNo": "RowNo 4",
+	"WorkDate": "/Date(1177752053000)/",
+	"WbsElement": "WbsElement 4",
+	"Ort": "Ort 4",
+	"StartTime": "PT9H15M24S",
+	"EndTime": "PT21H37M44S",
+	"Pause": "PT22H35M18S",
+	"Fstu": "PT2H18M56S",
+	"Fkm": 5101.49,
+	"Nk": "PT11H20M14S",
+	"Tsatz": 7638.68,
+	"Kzrz": "Kzrz 4",
+	"ShortText": "ShortText 4",
+	"WorkDuration": {},
+	"__metadata": {
+		"uri": "WorkEntrySet('RowNo%204')",
+		"type": "ZTSH_SRV.WorkEntry"
+	}
+}, {
+	"RowNo": "RowNo 5",
+	"WorkDate": "/Date(1158830453000)/",
+	"WbsElement": "WbsElement 5",
+	"Ort": "Ort 5",
+	"StartTime": "PT12H24M12S",
+	"EndTime": "PT20H54M14S",
+	"Pause": "PT5H1M51S",
+	"Fstu": "PT8H27M30S",
+	"Fkm": 100.85,
+	"Nk": "PT1H3M4S",
+	"Tsatz": 8688.55,
+	"Kzrz": "Kzrz 5",
+	"ShortText": "ShortText 5",
+	"WorkDuration": {},
+	"__metadata": {
+		"uri": "WorkEntrySet('RowNo%205')",
+		"type": "ZTSH_SRV.WorkEntry"
+	}
+}, {
+	"RowNo": "RowNo 6",
+	"WorkDate": "/Date(1406625653000)/",
+	"WbsElement": "WbsElement 6",
+	"Ort": "Ort 6",
+	"StartTime": "PT3H43M4S",
+	"EndTime": "PT21H2M45S",
+	"Pause": "PT3H8M55S",
+	"Fstu": "PT7H2M2S",
+	"Fkm": 9523.1,
+	"Nk": "PT5H50M31S",
+	"Tsatz": 8078.05,
+	"Kzrz": "Kzrz 6",
+	"ShortText": "ShortText 6",
+	"WorkDuration": {},
+	"__metadata": {
+		"uri": "WorkEntrySet('RowNo%206')",
+		"type": "ZTSH_SRV.WorkEntry"
+	}
+}, {
+	"RowNo": "RowNo 7",
+	"WorkDate": "/Date(1443000053000)/",
+	"WbsElement": "WbsElement 7",
+	"Ort": "Ort 7",
+	"StartTime": "PT17H29M24S",
+	"EndTime": "PT16H58M49S",
+	"Pause": "PT22H39M18S",
+	"Fstu": "PT8H35M28S",
+	"Fkm": 3324.62,
+	"Nk": "PT12H44M51S",
+	"Tsatz": 591.67,
+	"Kzrz": "Kzrz 7",
+	"ShortText": "ShortText 7",
+	"WorkDuration": {},
+	"__metadata": {
+		"uri": "WorkEntrySet('RowNo%207')",
+		"type": "ZTSH_SRV.WorkEntry"
+	}
+}, {
+	"RowNo": "RowNo 8",
+	"WorkDate": "/Date(1561713653000)/",
+	"WbsElement": "WbsElement 8",
+	"Ort": "Ort 8",
+	"StartTime": "PT5H43M31S",
+	"EndTime": "PT9H45M23S",
+	"Pause": "PT7H27M21S",
+	"Fstu": "PT4H0M49S",
+	"Fkm": 4853.71,
+	"Nk": "PT18H6M29S",
+	"Tsatz": 4053.58,
+	"Kzrz": "Kzrz 8",
+	"ShortText": "ShortText 8",
+	"WorkDuration": {},
+	"__metadata": {
+		"uri": "WorkEntrySet('RowNo%208')",
+		"type": "ZTSH_SRV.WorkEntry"
+	}
+}, {
+	"RowNo": "RowNo 9",
+	"WorkDate": "/Date(977217653000)/",
+	"WbsElement": "WbsElement 9",
+	"Ort": "Ort 9",
+	"StartTime": "PT18H15M21S",
+	"EndTime": "PT18H14M7S",
+	"Pause": "PT7H33M0S",
+	"Fstu": "PT10H27M32S",
+	"Fkm": 7495.46,
+	"Nk": "PT20H36M41S",
+	"Tsatz": 7826.71,
+	"Kzrz": "Kzrz 9",
+	"ShortText": "ShortText 9",
+	"WorkDuration": {},
+	"__metadata": {
+		"uri": "WorkEntrySet('RowNo%209')",
+		"type": "ZTSH_SRV.WorkEntry"
+	}
+}, {
+	"RowNo": "RowNo 10",
+	"WorkDate": "/Date(1275124853000)/",
+	"WbsElement": "WbsElement 10",
+	"Ort": "Ort 10",
+	"StartTime": "PT10H40M53S",
+	"EndTime": "PT7H17M54S",
+	"Pause": "PT7H10M10S",
+	"Fstu": "PT21H3M40S",
+	"Fkm": 3812,
+	"Nk": "PT22H30M56S",
+	"Tsatz": 6152.62,
+	"Kzrz": "Kzrz 10",
+	"ShortText": "ShortText 10",
+	"WorkDuration": {},
+	"__metadata": {
+		"uri": "WorkEntrySet('RowNo%2010')",
+		"type": "ZTSH_SRV.WorkEntry"
+	}
+}]

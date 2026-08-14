@@ -1,0 +1,81 @@
+<mvc:View controllerName="com.we.timesheet.controller.Worklist" xmlns="sap.m" xmlns:mvc="sap.ui.core.mvc"
+	xmlns:semantic="sap.f.semantic" xmlns:u="sap.ui.unified" xmlns:core="sap.ui.core">
+	<Page title="" id="idPageTitle" class="PageHeaderAlign">
+		<headerContent>
+			<Button text="{i18n>Export}" type="Ghost" icon="sap-icon://download" press="onSubmitConf" tooltip="Export" id="download"/>
+			<Button text="{i18n>Submit}" type="Ghost" icon="sap-icon://action" tooltip="Submit" press="onSubmitConf" id="idSubmitData"/>
+		</headerContent>
+		<content>
+			<!--	<Label text="Calendar Week:" id="idCalendarWeek"/>-->
+			<!--	<ObjectHeader class="ObjectHeaderPadding">
+					
+						<attributes>
+							<ObjectAttribute id="idDriverResourceStartDate" text=" " title="Calendar Week:"/>
+						
+						</attributes>
+					</ObjectHeader>-->
+			<u:CalendarDateInterval id="calendar" intervalSelection="false" select="onTapOnDate" startDateChange="onIntervalChange"
+				showWeekNumbers="false" width="100%"/>
+			<Table id="idWorklistTable" inset="false" items="{path:'/WorkEntrySet', suspended: true}" width="100%">
+				<headerToolbar>
+					<Toolbar>
+						<content>
+							<ToolbarSpacer/>
+							<!--	<Button text="Report Absence" icon="sap-icon://less" press="onReportAbsence"/>-->
+							<Button id="idCreateNew" text="{i18n>CreateNew}" type="Ghost" icon="sap-icon://add" press="onBtnNewPress"/>
+							<Button text="Overwrite" icon="sap-icon://add" press="onPressOverwrite" visible="false"/>
+						</content>
+					</Toolbar>
+				</headerToolbar>
+				<infoToolbar>
+					<Toolbar active="ture">
+						<Label text="" id="idTask"/>
+					</Toolbar>
+				</infoToolbar>
+				<columns>
+					<Column width="auto"></Column>
+					<Column width="15%"></Column>
+					<Column width="15%"></Column>
+					<Column width="15%"></Column>
+					<Column width="15%"></Column>
+				</columns>
+				<items>
+					<ColumnListItem id="idWorklistTableTemplate">
+						<customData>
+							<core:CustomData key="style-class" value="{path: 'Submitted' , formatter:'.formatStyle'}" writeToDom="true"/>
+						</customData>
+						<cells>
+							<ObjectListItem id="idObjTemplate" title="{= ${ExtReference} !== '' ? ${ExtReference} + ' - ' + ${ShortText} : ${ShortText} }" class="objList">
+								<attributes>
+									<ObjectAttribute text="{Project/ProjDesc}"/>
+									<ObjectAttribute text="{WbsElement}"/>
+									<ObjectAttribute text="{parts: [{path:'StartTime'}, {path: 'EndTime' }, {path: 'Pause' }], formatter:'.formatter.timeFormat'}"/>
+									<ObjectAttribute id="idOAOrt" text="" active="true" press="locationlinkPressed"/>
+								</attributes>
+								<customData>
+									<core:CustomData key="style-class" value="{path: 'Submitted' , formatter:'.formatStyle'}" writeToDom="true"/>
+								</customData>
+							</ObjectListItem>
+							<!--		<ObjectIdentifier title="{ShortText}"
+										text="{parts: [{path:'StartTime'}, {path: 'EndTime' }, {path: 'Pause' }], formatter:'.formatter.timeFormat'}"/>-->
+						</cells>
+						<cells>
+							<Link text="{Ort}" press="locationlinkPressed"/>
+						</cells>
+						<cells>
+							<Button icon="sap-icon://edit" press="onPressEdit" visible="{path: 'Submitted' , formatter:'.getVisible'}"/>
+						</cells>
+						<cells>
+							<Button icon="sap-icon://copy" press="onPressCopy" visible="true"/>
+						</cells>
+						<cells>
+							<Button icon="sap-icon://delete" press="onPressDelete" visible="{path: 'Submitted' , formatter:'.getVisible'}"/>
+						</cells>
+					</ColumnListItem>
+				</items>
+			</Table>
+			<ProgressIndicator id="idProgressInd" class="sapUiSmallMarginBottom" percentValue="" displayValue="" showValue="true" state="None"/>
+			<Text text="" id="idProgressText" class="sapUiSmallMarginBottom"/>
+		</content>
+	</Page>
+</mvc:View>

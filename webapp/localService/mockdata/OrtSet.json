@@ -1,0 +1,91 @@
+[{
+	"OrtId": "OrtId 1",
+	"Fkm": 4381.72,
+	"Fstu": 4359.73,
+	"OrtText": "OrtText 1",
+	"__metadata": {
+		"uri": "OrtSet('OrtId%201')",
+		"type": "ZTSH_SRV.Ort"
+	}
+}, {
+	"OrtId": "OrtId 2",
+	"Fkm": 7134.5,
+	"Fstu": 7977.74,
+	"OrtText": "OrtText 2",
+	"__metadata": {
+		"uri": "OrtSet('OrtId%202')",
+		"type": "ZTSH_SRV.Ort"
+	}
+}, {
+	"OrtId": "OrtId 3",
+	"Fkm": 9796.36,
+	"Fstu": 176.92,
+	"OrtText": "OrtText 3",
+	"__metadata": {
+		"uri": "OrtSet('OrtId%203')",
+		"type": "ZTSH_SRV.Ort"
+	}
+}, {
+	"OrtId": "OrtId 4",
+	"Fkm": 6300.3,
+	"Fstu": 6293.02,
+	"OrtText": "OrtText 4",
+	"__metadata": {
+		"uri": "OrtSet('OrtId%204')",
+		"type": "ZTSH_SRV.Ort"
+	}
+}, {
+	"OrtId": "OrtId 5",
+	"Fkm": 7491.99,
+	"Fstu": 9265.5,
+	"OrtText": "OrtText 5",
+	"__metadata": {
+		"uri": "OrtSet('OrtId%205')",
+		"type": "ZTSH_SRV.Ort"
+	}
+}, {
+	"OrtId": "OrtId 6",
+	"Fkm": 7779.26,
+	"Fstu": 8090.06,
+	"OrtText": "OrtText 6",
+	"__metadata": {
+		"uri": "OrtSet('OrtId%206')",
+		"type": "ZTSH_SRV.Ort"
+	}
+}, {
+	"OrtId": "OrtId 7",
+	"Fkm": 8379.21,
+	"Fstu": 9735.32,
+	"OrtText": "OrtText 7",
+	"__metadata": {
+		"uri": "OrtSet('OrtId%207')",
+		"type": "ZTSH_SRV.Ort"
+	}
+}, {
+	"OrtId": "OrtId 8",
+	"Fkm": 7418.28,
+	"Fstu": 6883.56,
+	"OrtText": "OrtText 8",
+	"__metadata": {
+		"uri": "OrtSet('OrtId%208')",
+		"type": "ZTSH_SRV.Ort"
+	}
+}, {
+	"OrtId": "OrtId 9",
+	"Fkm": 1607.25,
+	"Fstu": 6261.8,
+	"OrtText": "OrtText 9",
+	"__metadata": {
+		"uri": "OrtSet('OrtId%209')",
+		"type": "ZTSH_SRV.Ort"
+	}
+}, {
+	"OrtId": "OrtId 10",
+	"Fkm": 9600.13,
+	"Fstu": 4098.18,
+	"OrtText": "OrtText 10",
+	"__metadata": {
+		"uri": "OrtSet('OrtId%2010')",
+		"type": "ZTSH_SRV.Ort"
+	}
+}]

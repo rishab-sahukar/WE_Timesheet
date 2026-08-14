@@ -1,0 +1,27 @@
+<core:FragmentDefinition xmlns="sap.m" xmlns:core="sap.ui.core" xmlns:f="sap.ui.layout.form" xmlns:mc="sap.suite.ui.microchart">
+	<Popover id="myListPopover" title="Travel Details" placement="Auto" initialFocus="idBOK" showHeader="true">
+		<f:SimpleForm editable="false" layout="ResponsiveGridLayout" title="" labelSpanXL="5" labelSpanL="5" labelSpanM="5" labelSpanS="5"
+			adjustLabelSpan="false" emptySpanXL="4" emptySpanL="0" emptySpanM="4" emptySpanS="0" columnsXL="1" columnsL="1" columnsM="1"
+			singleContainerFullSize="false" width="300px">
+			<f:content>
+				<Label text="KM/Miles"/>
+				<Text text="" id="idTravelDistance"/>
+				<Label text="Travel Time"/>
+				<Text text="" id="idTravelTime"/>
+				<Label text="Daily Rate"/>
+				<Text text="" id="idDailyRate"/>
+				<Label text="Absence Time"/>
+				<Text text="" id="idAbsenceTime"/>
+				<Label text="Expenses"/>
+				<Text text="" id="idExpenses"/>
+			</f:content>
+		</f:SimpleForm>
+		<Toolbar>
+			<content>
+				<Title id="idFOAppoinment" text=" "></Title>
+				<ToolbarSpacer/>
+				<Button icon="sap-icon://decline" tooltip="Close" press="onPopoverClosePress"/>
+			</content>
+		</Toolbar>
+	</Popover>
+</core:FragmentDefinition>
